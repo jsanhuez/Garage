@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Garage_Business/Garage_Business.csproj" Id="918c89ec-0b30-469f-ad31-5570e73067a7" />
+  <Project Path="../Garage_Data/Garage_Data.csproj" Id="562425dc-c473-41dc-855a-55b3c7404356" />
+  <Project Path="Garage_UI.csproj" Id="29b66b2d-bc5b-417b-8226-4f5d6bc93c9f" />
+</Solution>
